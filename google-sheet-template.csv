@@ -1,0 +1,4 @@
+id,title,type,department,location,mode,experience,duration,skills,description,deadline,applyLink,status,featured,createdAt
+VOC-001,Full Stack Web Developer Intern,Internship,Engineering,Remote,Remote,Fresher,3 Months,"React, Node.js, Tailwind CSS",Assist in building scalable web dashboards and API services.,2026-12-31,https://forms.google.com,Active,TRUE,2026-08-01
+VOC-002,Junior Python/Django Engineer,Job,Backend Development,New Delhi,Hybrid,0-1 Years,Full Time,"Python, Django, PostgreSQL, Docker",Design and maintain microservices for cohort learning platforms.,2026-11-30,https://forms.google.com,Active,FALSE,2026-08-10
+VOC-003,Campus Ambassador Lead,Internship,Community,Remote,Remote,Fresher,2 Months,"Communication, Outreach, Event Management",Lead college outreach programs and developer hackathons.,2026-05-01,https://forms.google.com,Closed,FALSE,2026-01-01
