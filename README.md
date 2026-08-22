@@ -1,5 +1,12 @@
 # VaultofCodes Portal
 
+> **Interactive demo:** [Open VaultofCodes](https://ashish-k28.github.io/VaultOfCodes/)
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20Website-d5f33f?style=for-the-badge&logo=googlechrome&logoColor=101515)](https://ashish-k28.github.io/VaultOfCodes/)
+[![GitHub Pages](https://img.shields.io/badge/Deployed-GitHub%20Pages-101515?style=for-the-badge&logo=github)](https://ashish-k28.github.io/VaultOfCodes/)
+
+![VaultofCodes portal preview](About%20Us%20Page%20-%20VaultOfCodes.png)
+
 ## Live Showcase
 
 Visit the interactive website: **https://ashish-k28.github.io/VaultOfCodes/**
