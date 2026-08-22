@@ -1,5 +1,11 @@
 # VaultofCodes Portal
 
+## Live Showcase
+
+Visit the interactive website: **https://ashish-k28.github.io/VaultOfCodes/**
+
+The site is deployed automatically to GitHub Pages whenever `main` is updated. GitHub Pages must be enabled with **Source: GitHub Actions** in the repository settings after the first workflow run.
+
 A responsive React career and cohort portal for VaultofCodes. The app combines an editorial About experience with a searchable opportunity board backed by Google Sheets through Google Apps Script.
 
 ## Features
